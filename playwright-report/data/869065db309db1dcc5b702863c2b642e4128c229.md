@@ -1,0 +1,207 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - complementary [ref=e5]:
+    - img "Logo Icon" [ref=e8]
+    - img "Sidebar Toggle" [ref=e13] [cursor=pointer]
+    - generic [ref=e15]:
+      - img "Company Profile" [ref=e20] [cursor=pointer]
+      - img "Claims History" [ref=e27]
+      - img "Locations - Payroll" [ref=e34]
+      - img "Underwriting Information" [ref=e41]
+      - img "Workers' Comp" [ref=e48]
+      - img "Pricing" [ref=e55]
+      - img "Proposal" [ref=e62]
+    - img "powered_by_icon" [ref=e65]
+    - link "Contact Us" [ref=e67] [cursor=pointer]:
+      - /url: mailto:helpdesk@insurecomp.com
+      - img "Contact Us" [ref=e68]
+  - generic [ref=e69]:
+    - generic [ref=e70]:
+      - generic [ref=e71] [cursor=pointer]:
+        - img "Back" [ref=e72]
+        - generic [ref=e73]: List View
+      - generic [ref=e74]:
+        - generic [ref=e75]: S
+        - generic [ref=e76]:
+          - generic [ref=e77]: Sivakumarmadhan
+          - button "Dropdown" [ref=e78] [cursor=pointer]:
+            - img "Dropdown" [ref=e79]
+    - generic [ref=e80]:
+      - generic [ref=e83]: Company Profile
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - generic [ref=e90]:
+              - generic [ref=e92]: Upload Documents
+              - generic [ref=e93]:
+                - generic [ref=e97]:
+                  - generic [ref=e98]:
+                    - img "Info" [ref=e103] [cursor=pointer]
+                    - button "View" [ref=e105] [cursor=pointer]:
+                      - paragraph [ref=e106]: View
+                  - generic [ref=e107]:
+                    - generic [ref=e108] [cursor=pointer]:
+                      - img "Upload" [ref=e109]
+                      - generic [ref=e110]: Browse
+                      - generic [ref=e111]: Acord
+                    - paragraph
+                - generic [ref=e115]:
+                  - generic [ref=e116]:
+                    - img "Info" [ref=e121] [cursor=pointer]
+                    - button "View" [ref=e123] [cursor=pointer]:
+                      - paragraph [ref=e124]: View
+                  - generic [ref=e125]:
+                    - generic [ref=e126] [cursor=pointer]:
+                      - img "Upload" [ref=e127]
+                      - generic [ref=e128]: Browse
+                      - generic [ref=e129]: RFP
+                    - paragraph
+            - generic [ref=e130]:
+              - generic [ref=e132]: Company Details
+              - generic [ref=e133]:
+                - generic [ref=e135]:
+                  - generic [ref=e136]: Company Name (Applicant Name) *
+                  - textbox "Company Name (Applicant Name) *" [ref=e138]: companyName
+                - generic [ref=e140]:
+                  - generic [ref=e141]: Doing Business As
+                  - textbox "Doing Business As" [ref=e143]: doingBusinessAs
+                - generic [ref=e145]:
+                  - generic [ref=e146]: FEIN
+                  - textbox "FEIN" [ref=e148]
+                - generic [ref=e150]:
+                  - generic [ref=e151]: Entity Type*
+                  - generic [ref=e153] [cursor=pointer]:
+                    - generic [ref=e154]: Select ...
+                    - img "drop" [ref=e156]
+                  - generic [ref=e157]:
+                    - generic [ref=e158] [cursor=pointer]: Corporation
+                    - generic [ref=e159] [cursor=pointer]: Joint Venture
+                    - generic [ref=e160] [cursor=pointer]: LLC
+                    - generic [ref=e161] [cursor=pointer]: Partnership
+                    - generic [ref=e162] [cursor=pointer]: Sole Proprietor
+                    - generic [ref=e163] [cursor=pointer]: Trust
+                    - generic [ref=e164] [cursor=pointer]: Others
+                - generic [ref=e166]:
+                  - generic [ref=e167]: Description of Operations *
+                  - textbox "Description of Operations *" [ref=e169]
+                - generic [ref=e171]:
+                  - generic [ref=e172]: WC Start Date *
+                  - textbox "WC Start Date *" [ref=e174]:
+                    - /placeholder: MM/DD/YYYY
+                - generic [ref=e176]:
+                  - generic [ref=e177]: Anticipated First Payroll Date *
+                  - textbox "Anticipated First Payroll Date *" [ref=e179]:
+                    - /placeholder: MM/DD/YYYY
+                - generic [ref=e181]:
+                  - generic [ref=e182]: Years in Business
+                  - textbox "Years in Business" [ref=e184]
+                - generic [ref=e186]:
+                  - generic [ref=e187]: Vertical*
+                  - generic [ref=e189] [cursor=pointer]:
+                    - generic [ref=e190]: Select ...
+                    - img "drop" [ref=e192]
+            - generic [ref=e193]:
+              - generic [ref=e195]: Mailing Address
+              - generic [ref=e196]:
+                - generic [ref=e198]:
+                  - generic [ref=e199]: Street Address
+                  - textbox "Street Address" [ref=e201]
+                - generic [ref=e203]:
+                  - generic [ref=e204]: Zip Code
+                  - textbox "Zip Code" [ref=e206]
+                - generic [ref=e208]:
+                  - generic [ref=e209]: City
+                  - textbox "City" [ref=e211]
+                - generic [ref=e213]:
+                  - generic [ref=e214]: State
+                  - generic [ref=e216] [cursor=pointer]:
+                    - generic [ref=e217]: Select
+                    - img "drop" [ref=e219]
+            - generic [ref=e220]:
+              - generic [ref=e222]: Physical Address
+              - generic [ref=e223]:
+                - generic [ref=e226]:
+                  - checkbox "Same as mailing address" [ref=e227]
+                  - generic [ref=e228]: Same as mailing address
+                - generic [ref=e230]:
+                  - generic [ref=e231]: Street Address
+                  - textbox "Street Address" [ref=e233]
+                - generic [ref=e235]:
+                  - generic [ref=e236]: Zip Code
+                  - textbox "Zip Code" [ref=e238]
+                - generic [ref=e240]:
+                  - generic [ref=e241]: City
+                  - textbox "City" [ref=e243]
+                - generic [ref=e245]:
+                  - generic [ref=e246]: State
+                  - generic [ref=e248] [cursor=pointer]:
+                    - generic [ref=e249]: Select
+                    - img "drop" [ref=e251]
+            - generic [ref=e252]:
+              - generic [ref=e254]: Requested Admin
+              - generic [ref=e255]:
+                - generic [ref=e257]:
+                  - generic [ref=e258]: Requested Payment Cycle
+                  - generic [ref=e259]:
+                    - generic [ref=e260]:
+                      - radio "Weekly" [ref=e261]
+                      - generic [ref=e262]: Weekly
+                    - generic [ref=e263]:
+                      - radio "Bi Weekly" [checked] [ref=e264]
+                      - generic [ref=e265]: Bi Weekly
+                    - generic [ref=e266]:
+                      - radio "Semi-Monthly" [ref=e267]
+                      - generic [ref=e268]: Semi-Monthly
+                    - generic [ref=e269]:
+                      - radio "Monthly" [ref=e270]
+                      - generic [ref=e271]: Monthly
+                - generic [ref=e273]:
+                  - generic [ref=e274]: Requested Admin Fee Type
+                  - generic [ref=e276] [cursor=pointer]:
+                    - generic [ref=e277]: Select
+                    - img "drop" [ref=e279]
+            - generic [ref=e280]:
+              - generic [ref=e282]: Broker, Sales & Marketing
+              - generic [ref=e285]:
+                - generic [ref=e287]:
+                  - generic [ref=e288]: Deal type*
+                  - generic [ref=e290] [cursor=pointer]:
+                    - generic [ref=e291]: Select ...
+                    - img "drop" [ref=e293]
+                - generic [ref=e295]:
+                  - generic [ref=e296]: Sales rep*
+                  - generic [ref=e298] [cursor=pointer]:
+                    - generic [ref=e299]: Select ...
+                    - img "drop" [ref=e301]
+                - generic [ref=e303]:
+                  - generic [ref=e304]: Marketing lead source
+                  - generic [ref=e306] [cursor=pointer]:
+                    - generic [ref=e307]: Select
+                    - img "drop" [ref=e309]
+          - button "Save & Continue" [ref=e313] [cursor=pointer]:
+            - img [ref=e314]
+            - text: Save & Continue
+        - generic [ref=e316]:
+          - button "Attachments Expand" [ref=e319] [cursor=pointer]:
+            - generic [ref=e320]:
+              - text: Attachments
+              - button "Expand" [ref=e321]:
+                - img "Expand" [ref=e322]
+          - button "Activities Expand" [ref=e325] [cursor=pointer]:
+            - generic [ref=e326]:
+              - text: Activities
+              - button "Expand" [ref=e327]:
+                - img "Expand" [ref=e328]
+          - button "Comments Expand" [ref=e331] [cursor=pointer]:
+            - generic [ref=e332]:
+              - text: Comments
+              - button "Expand" [ref=e333]:
+                - img "Expand" [ref=e334]
+          - button "Information Statements Expand" [ref=e337] [cursor=pointer]:
+            - generic [ref=e338]:
+              - text: Information Statements
+              - button "Expand" [ref=e339]:
+                - img "Expand" [ref=e340]
+```

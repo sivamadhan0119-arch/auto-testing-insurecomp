@@ -1,0 +1,204 @@
+{
+  "environment": "QA",
+
+  "environments": {
+    "QA": {
+      "baseURL": "https://qa.peoplease.insurecomp.com/login",
+      "submissionInfoURL": "https://qa.peoplease.insurecomp.com/submission-info",
+      "credentials": {
+        "email": "sivakumarmadhan@insurecomp.com",
+        "password": "Mskumar@19"
+      }
+    },
+
+    "DEV": {
+      "baseURL": "https://uat.peoplease.insurecomp.com/login",
+      "credentials": {
+        "email": "sivakumarmadhan@insurecomp.com",
+        "password": "Mskumar@19"
+      }
+    },
+
+    "PROD": {
+      "baseURL": "https://peoplease.insurecomp.com/login",
+      "credentials": {
+        "email": "sivakumarmadhan@insurecomp.com",
+        "password": "Testprod@123"
+      }
+    },
+
+    "REVAMP": {
+      "baseURL": "https://beta.app.insurecomp.com",
+      "credentials": {
+        "email": "sivakumarmadhan@insurecomp.com",
+        "password": "Mskumar@19"
+      }
+    }
+  },
+
+  "pages": {
+    "loginPage": {
+      "locators": {
+        "emailField": { "type": "textbox", "name": "Email Address" },
+        "passwordField": { "type": "textbox", "name": "Password" },
+        "loginButton": { "type": "button", "name": "Login" }
+      }
+    },
+
+    "companyProfilePage": {
+      "locators": {
+        "companyNameField": { "type": "textbox", "name": "Company Name (Applicant Name" },
+        "doingBusinessAsField": { "type": "textbox", "name": "Doing Business As" },
+        "feinField": { "type": "textbox", "name": "FEIN" },
+        "entityTypeDropdown": { "type": "dropdown", "selector": "#entity_type" },
+        "operationsDescriptionField": { "type": "textbox", "name": "Description of Operations *" },
+        "wcStartDateField": { "type": "textbox", "name": "WC Start Date *" },
+        "firstPayrollDateField": { "type": "textbox", "name": "Anticipated First Payroll" },
+        "yearsInBusinessField": { "type": "textbox", "name": "Years in Business" },
+        "verticalDropdown": { "type": "dropdown", "selector": "#vertical" },
+        "zipCodeField": { "type": "locator", "selector": "#zip_code" },
+        "feesDropdown": { "type": "dropdown", "selector": "#fees" },
+        "percentageField": { "type": "textbox", "name": "Percentage input" },
+        "dealTypeDropdown": { "type": "dropdown", "selector": "#deal_type .selected-value" },
+        "ownershipDropdown": { "type": "text", "value": "Select ..." },
+        "leadSourceDropdown": { "type": "dropdown", "selector": "#lead_source" },
+        "saveContinueButton": { "type": "button", "name": "Save & Continue" }
+      }
+    },
+
+    "claimHistoryPage": {
+      "locators": {
+        "yesRadio": { "type": "role", "role": "radio", "name": "Yes" },
+        "valuationDate": { "type": "textbox", "name": "Valuation Date *" },
+        "effDate": { "type": "locator", "selector": "#eff_date" },
+        "expDate": { "type": "locator", "selector": "#exp_date" },
+        "historicalPayroll": { "type": "locator", "selector": "#historical_payroll" },
+        "totalPaid": { "type": "locator", "selector": "#total_paid" },
+        "totalReserves": { "type": "locator", "selector": "#total_reserves" },
+        "totalIncurred": { "type": "locator", "selector": "#total_incurred" },
+        "claimsCount": { "type": "locator", "selector": "#number_of_claims" },
+        "annualPremium": { "type": "locator", "selector": "#annual_premium" },
+        "checkbox3": { "type": "checkbox", "nth": 3 },
+        "checkbox4": { "type": "checkbox", "nth": 4 },
+        "saveContinueButton": { "type": "button", "name": "Save & Continue" }
+      }
+    }
+  },
+
+  "tests": [
+    {
+      "name": "Login Test",
+      "page": "loginPage",
+      "steps": [
+        { "action": "navigate", "value": "env.baseURL" },
+        { "action": "type", "locator": "emailField", "value": "env.credentials.email" },
+        { "action": "type", "locator": "passwordField", "value": "env.credentials.password" },
+        { "action": "click", "locator": "loginButton", "waitForNavigation": true },
+        { "action": "wait", "value": 5500 }
+      ]
+    },
+
+    {
+      "name": "Company Profile Test",
+      "page": "companyProfilePage",
+      "dataFile": "testdata/Test.data.json",
+
+      "steps": [
+        { "action": "navigate", "value": "env.submissionInfoURL" },
+        { "action": "wait", "value": 5500 },
+        { "action": "type", "locator": "companyNameField", "value": "companyName" },
+        { "action": "type", "locator": "doingBusinessAsField", "value": "doingBusinessAs" },
+        { "action": "type", "locator": "feinField", "value": "fein" },
+        { "action": "dropdownSelect", "locator": "entityTypeDropdown", "value": "entityType" },
+        { "action": "type", "locator": "operationsDescriptionField", "value": "operationsDescription" },
+        { "action": "type", "locator": "wcStartDateField", "value": "wcStartDate" },
+        { "action": "press", "key": "Tab" },
+        { "action": "type", "locator": "firstPayrollDateField", "value": "firstPayrollDate" },
+        { "action": "press", "key": "Tab" },
+        { "action": "type", "locator": "yearsInBusinessField", "value": "yearsInBusiness" },
+        { "action": "dropdownSelectExact", "locator": "verticalDropdown", "value": "vertical" },
+        { "action": "type", "locator": "zipCodeField", "value": "zipCode" },
+        { "action": "dropdownSelect", "locator": "feesDropdown", "value": "feesOption" },
+        { "action": "type", "locator": "percentageField", "value": "percentage" },
+        { "action": "dropdownSelect", "locator": "dealTypeDropdown", "value": "dealType" },
+        { "action": "dropdownSelect", "locator": "ownershipDropdown", "value": "ownership" },
+        { "action": "dropdownSelect", "locator": "leadSourceDropdown", "value": "leadSource" },
+        { "action": "click", "locator": "saveContinueButton" }
+      ]
+    },
+
+    {
+      "name": "Claim History Test",
+      "page": "claimHistoryPage",
+      "dataFile": "testdata/Test.data.json",
+
+     "steps": [
+      { "action": "click", "locator": "yesRadio" },
+      { "action": "type", "locator": "valuationDate", "value": "claimHistory.valuationDate" },
+      {
+        "action": "loop",
+        "array": "claimHistory.historicalClaims",
+        "index": "i",
+
+        "steps": [
+        {
+          "action": "type",
+          "locator": "effDate",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].effectiveDate"
+        },
+        {
+          "action": "type",
+          "locator": "expDate",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].expirationDate"
+        },
+        {
+          "action": "type",
+          "locator": "historicalPayroll",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].payroll"
+        },
+        {
+          "action": "type",
+          "locator": "totalPaid",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].totalPaid"
+        },
+        {
+          "action": "type",
+          "locator": "totalReserves",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].totalReserves"
+        },
+        {
+          "action": "type",
+          "locator": "totalIncurred",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].totalIncurred"
+        },
+        {
+          "action": "type",
+          "locator": "claimsCount",
+          "nth": "{{i}}",
+          "value": "claimHistory.historicalClaims[{{i}}].claimsCount"
+        },
+
+        {
+          "action": "if",
+          "condition": "claimHistory.historicalClaims[i].noCoverage === true",
+          "then": {
+            "action": "click",
+            "locator": "checkbox4"
+          }
+        }
+      ]
+    },
+
+    { "action": "click", "locator": "saveContinueButton" }
+  ]
+}
+  ]
+}
+
+

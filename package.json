@@ -1,0 +1,27 @@
+{
+  "name": "automation-project",
+  "version": "1.0.0",
+  "description": "Playwright automation framework with multi-environment support",
+  "main": "index.js",
+
+  "scripts": {
+    "test": "npx playwright test",
+
+    "test:qa": "ENV=QA npx playwright test",
+    "test:qa:headed": "ENV=QA npx playwright test --headed",
+    "test:qa:debug": "ENV=QA npx playwright test --debug",
+    "test:dev": "ENV=DEV npx playwright test",
+    "test:prod": "ENV=PROD npx playwright test",
+    "test:revamp": "ENV=REVAMP npx playwright test",
+
+    "show-report": "npx playwright show-report"
+  },
+
+  "author": "",
+  "license": "ISC",
+
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.1"
+  }
+}

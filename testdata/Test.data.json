@@ -1,0 +1,60 @@
+{
+  "companyProfile": {
+    "companyName": "Test auto",
+    "doingBusinessAs": "SAS1",
+    "fein": "2433",
+    "entityType": "Joint Venture",
+    "operationsDescription": "Software development",
+    "wcStartDate": "09/23/2025",
+    "firstPayrollDate": "09/28/2025",
+    "yearsInBusiness": "3",
+    "vertical": "Transportation",
+    "zipCode": "90045",
+    "feesOption": "% of Payroll",
+    "percentage": "10",
+    "dealType": "Direct",
+    "ownership": "House",
+    "leadSource": "Colleague Referral"
+  },
+
+  "claimHistory": {
+    "valuationDate": "09/26/2025",
+    "historicalClaims": [
+      {
+        "effectiveDate": "02/12/2025",
+        "expirationDate": "12/31/2025",
+        "payroll": "200000",
+        "totalPaid": "5000",
+        "totalReserves": "5000",
+        "totalIncurred": "10000",
+        "claimsCount": "1",
+        "annualPremium": "",
+        "noCoverage": false
+      },
+      {
+        "effectiveDate": "02/12/2025",
+        "expirationDate": "12/31/2025",
+        "payroll": "300000",
+        "totalPaid": "10000",
+        "totalReserves": "5000",
+        "totalIncurred": "15000",
+        "claimsCount": "1",
+        "annualPremium": "",
+        "noCoverage": false
+      },
+      {
+        "effectiveDate": "02/12/2025",
+        "expirationDate": "12/31/2025",
+        "payroll": "400000",
+        "totalPaid": "12000",
+        "totalReserves": "8000",
+        "totalIncurred": "20000",
+        "claimsCount": "1",
+        "annualPremium": "",
+        "noCoverage": true
+      }
+    ]
+  }
+}
+
+

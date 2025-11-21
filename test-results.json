@@ -1,0 +1,94 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Shiva\\Desktop\\test-automation\\playwright.config.js",
+    "rootDir": "C:/Users/Shiva/Desktop/test-automation",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Shiva/Desktop/test-automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Shiva/Desktop/test-automation",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "C:/Users/Shiva/Desktop/test-automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "C:/Users/Shiva/Desktop/test-automation",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.56.1",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "TypeError: Cannot read properties of undefined (reading 'tests')",
+      "stack": "TypeError: Cannot read properties of undefined (reading 'tests')\n    at C:\\Users\\Shiva\\Desktop\\test-automation\\test\\run-json.spec.js:53:14\n    at Object.<anonymous> (C:\\Users\\Shiva\\Desktop\\test-automation\\test\\run-json.spec.js:36:6)",
+      "location": {
+        "file": "C:\\Users\\Shiva\\Desktop\\test-automation\\test\\run-json.spec.js",
+        "column": 14,
+        "line": 53
+      },
+      "snippet": "\u001b[90m   at \u001b[39mtest\\run-json.spec.js:53\n\n\u001b[0m \u001b[90m 51 |\u001b[39m\n \u001b[90m 52 |\u001b[39m   \u001b[90m// Generate tests dynamically from config\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 53 |\u001b[39m   mainConfig\u001b[33m.\u001b[39mtests\u001b[33m.\u001b[39mforEach(testDef \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 54 |\u001b[39m     test(testDef\u001b[33m.\u001b[39mname\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 55 |\u001b[39m       \u001b[36mconst\u001b[39m pageConfig \u001b[33m=\u001b[39m mainConfig\u001b[33m.\u001b[39mpages[testDef\u001b[33m.\u001b[39mpage]\u001b[33m;\u001b[39m\n \u001b[90m 56 |\u001b[39m       \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mpageConfig) {\u001b[0m"
+    },
+    {
+      "message": "Error: No tests found",
+      "stack": "Error: No tests found"
+    }
+  ],
+  "stats": {
+    "startTime": "2025-11-18T10:42:51.810Z",
+    "duration": 103.34000000000015,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
